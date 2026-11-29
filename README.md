@@ -117,10 +117,10 @@
       <td><b>Stargazers:</b><br>20</td>
     </tr>
     <tr align="center">
-      <td><b>Longest Streak:</b><br>82 days</td>
+      <td><b>Longest Streak:</b><br>75 days</td>
       <td><b>Current Streak:</b><br>0 days</td>
-      <td><b>Active Days:</b><br>147</td>
-      <td><b>Consistency:</b><br>40.27%</td>
+      <td><b>Active Days:</b><br>140</td>
+      <td><b>Consistency:</b><br>38.36%</td>
     </tr>
   </table>
   <p><i>Automatically synchronized from GitHub contribution data.</i></p>
