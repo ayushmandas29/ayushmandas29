@@ -1,7 +1,7 @@
 {
     "username": "ayushmandas29",
     "metrics": {
-        "total_commits": 488,
+        "total_commits": 445,
         "total_prs": 3,
         "total_reviews": 0,
         "total_issues": 0,
@@ -12,5 +12,5 @@
         "consistency_score": 32.88,
         "active_days": 120
     },
-    "last_updated": "2026-12-20T16:52:47.262112+00:00"
+    "last_updated": "2026-12-21T04:09:20.617253+00:00"
 }
